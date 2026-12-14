@@ -51,6 +51,19 @@
       "protocolId": "trauma-patient-care-guidelines-general-trauma-management",
       "pageText": ["place tourniquet", "commercial tourniquets", "via tourniquets"],
       "keywords": ["tourniquet", "TQ", "C-A-T", "CAT tourniquet", "windlass", "hemorrhage", "hemorrhage control", "severe bleeding", "stop the bleed", "amputation", "tourniquet conversion"]
+    },
+    {
+      "id": "transcutaneous-pacing",
+      "title": "Transcutaneous Pacing",
+      "summary": "When to pace, front and back pads, starting at maximum current, confirming capture, and dialing back",
+      "scope": "Paramedic",
+      "file": "videos/transcutaneous-pacing-v2.mp4",
+      "poster": "videos/transcutaneous-pacing-v2.jpg",
+      "durationSec": 128,
+      "bytes": 9526700,
+      "protocolId": "cardiac-patient-care-guidelines-bradycardia-symptomatic",
+      "pageText": ["attempt transcutaneous pacing", "transcutaneous pacing (tcp)"],
+      "keywords": ["pacing", "pacer", "TCP", "transcutaneous", "bradycardia", "heart block", "pacing pads", "capture", "electrical capture", "mechanical capture", "external pacing"]
     }
   ]
 }
