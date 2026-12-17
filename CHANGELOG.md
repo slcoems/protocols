@@ -37,3 +37,7 @@
 ## 2026-12-14
 
 - Added procedure video: Transcutaneous Pacing (Home → Procedure Videos; linked from Bradycardia (Symptomatic))
+
+## 2026-12-17
+
+- Added procedure video: IO Access (Home → Procedure Videos; linked from Shock, Sepsis, & Fluid Therapy and Cardiac Arrest). 3D bones: BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution-Share Alike 2.1 Japan; this video is shared under the same license. Body models: Blender Studio Human Base Meshes (CC0)

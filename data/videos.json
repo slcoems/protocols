@@ -64,6 +64,19 @@
       "protocolId": "cardiac-patient-care-guidelines-bradycardia-symptomatic",
       "pageText": ["attempt transcutaneous pacing", "transcutaneous pacing (tcp)"],
       "keywords": ["pacing", "pacer", "TCP", "transcutaneous", "bradycardia", "heart block", "pacing pads", "capture", "electrical capture", "mechanical capture", "external pacing"]
+    },
+    {
+      "id": "io-access",
+      "title": "IO Access",
+      "summary": "When to use IO, finding the tibia, upper-arm and child femur sites, choosing the needle, inserting, flushing, and reassessing",
+      "scope": "AEMT / Paramedic",
+      "file": "videos/io-access-v1.mp4",
+      "poster": "videos/io-access-v1.jpg",
+      "durationSec": 163,
+      "bytes": 9798234,
+      "protocolId": "general-patient-care-guidelines-shock-sepsis-fluid-therapy",
+      "pageText": ["insert 2 large bore iv/io", "io/iv access", "ventilations, and iv/io access"],
+      "keywords": ["IO", "intraosseous", "EZ-IO", "vascular access", "IV/IO", "tibia", "humerus", "upper arm", "distal femur", "pediatric IO", "needle size", "flush", "pressure bag"]
     }
   ]
 }
